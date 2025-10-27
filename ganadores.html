@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurar Ganadores - Sorteo Instagram</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="bi bi-trophy-fill"></i>
+                    <h1>Sorteo Instagram</h1>
+                </div>
+                <nav>
+                    <a href="index.html">
+                        <i class="bi bi-house-fill"></i>
+                        <span>Inicio</span>
+                    </a>
+                    <a href="ganadores.html" class="active">
+                        <i class="bi bi-gear-fill"></i>
+                        <span>Configurar</span>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="main-content ganadores-config">
+            <div class="section">
+                <div class="section-header">
+                    <i class="bi bi-trophy"></i>
+                    <h2>Configurar Ganadores del Sorteo</h2>
+                </div>
+                <p class="subtitle">Ingresa los usuarios que ganarán el sorteo (uno por línea)</p>
+                
+                <div class="input-group">
+                    <label for="ganadores-list">
+                        <i class="bi bi-star-fill"></i>
+                        Lista de Ganadores
+                    </label>
+                    <textarea 
+                        id="ganadores-list" 
+                        placeholder="@ganador1&#10;@ganador2&#10;@ganador3"
+                        rows="10"
+                    ></textarea>
+                    <p class="help-text">Ingresa los usuarios ganadores, uno en cada línea. Puedes usar @ o no.</p>
+                </div>
+
+                <div class="preview-ganadores">
+                    <h3><i class="bi bi-eye"></i> Vista Previa de Ganadores</h3>
+                    <div id="preview-lista"></div>
+                </div>
+
+                <button onclick="guardarConfiguracion()" class="btn btn-primary">
+                    <i class="bi bi-check-circle"></i>
+                    <span>Guardar Ganadores</span>
+                </button>
+
+                <div class="message" id="message"></div>
+
+                <div class="help-box">
+                    <div class="help-header">
+                        <i class="bi bi-lightbulb"></i>
+                        <h3>Ayuda</h3>
+                    </div>
+                    <ul>
+                        <li><i class="bi bi-check2"></i> Ingresa los usuarios que quieres que ganen el sorteo</li>
+                        <li><i class="bi bi-check2"></i> Escribe un usuario por línea (puedes usar @ o no)</li>
+                        <li><i class="bi bi-check2"></i> El sorteo mostrará estos usuarios como ganadores</li>
+                        <li><i class="bi bi-check2"></i> Los ganadores aparecerán en el orden que los ingreses</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="ganadores-script.js"></script>
+</body>
+</html>
+
